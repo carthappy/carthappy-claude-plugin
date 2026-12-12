@@ -1,0 +1,20 @@
+{
+  "name": "carthappy",
+  "displayName": "CartHappy",
+  "version": "0.1.0",
+  "description": "Compare grocery prices across US retailers and keep your CartHappy grocery list.",
+  "author": {
+    "name": "CartHappy",
+    "url": "https://www.carthappy.com"
+  },
+  "homepage": "https://www.carthappy.com/mcp/claude/docs",
+  "repository": "https://github.com/carthappy/carthappy-claude-plugin",
+  "keywords": [
+    "grocery",
+    "prices",
+    "grocery list",
+    "carthappy"
+  ],
+  "privacyPolicyUrl": "https://www.carthappy.com/privacy",
+  "termsOfServiceUrl": "https://www.carthappy.com/terms"
+}

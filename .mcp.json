@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "carthappy": {
+      "type": "http",
+      "url": "https://www.carthappy.com/mcp/claude"
+    }
+  }
+}
