@@ -21,15 +21,3 @@ MCP documentation: https://www.carthappy.com/mcp/claude/docs
 ## Install
 
 In Claude, open the plugin directory and add CartHappy.
-
-## Structure
-
-```
-.claude-plugin/
-  plugin.json        # plugin manifest
-  marketplace.json   # makes this repo installable as a marketplace
-.mcp.json            # CartHappy MCP server
-skills/
-  grocery-shopping/
-    SKILL.md
-```
