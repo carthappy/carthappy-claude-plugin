@@ -1,6 +1,6 @@
 {
   "name": "carthappy",
-  "description": "CartHappy plugins for Claude",
+  "description": "Tell Claude what groceries you need. CartHappy compares prices across US retailers near you and shows you where your list costs less.",
   "owner": {
     "name": "CartHappy",
     "url": "https://www.carthappy.com"
@@ -9,7 +9,7 @@
     {
       "name": "carthappy",
       "source": "./",
-      "description": "Compare grocery prices across US retailers and keep your CartHappy grocery list."
+      "description": "Tell Claude what groceries you need. CartHappy compares prices across US retailers near you and shows you where your list costs less."
     }
   ]
 }

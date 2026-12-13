@@ -1,7 +1,7 @@
 {
   "name": "carthappy",
-  "displayName": "CartHappy",
-  "version": "0.1.0",
+  "displayName": "CartHappy Grocery Assistant",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "description": "Tell Claude what groceries you need. CartHappy compares prices across US retailers near you and shows you where your list costs less.",
   "icon": "./.claude-plugin/icon.png",
@@ -14,9 +14,14 @@
   "keywords": [
     "grocery",
     "prices",
+    "price comparison",
     "grocery list",
+    "shopping list",
+    "coupons",
     "carthappy"
   ],
   "privacyPolicyUrl": "https://www.carthappy.com/privacy",
-  "termsOfServiceUrl": "https://www.carthappy.com/terms"
+  "termsOfServiceUrl": "https://www.carthappy.com/terms",
+  "documentationUrl": "https://www.carthappy.com/mcp/claude/docs",
+  "supportUrl": "https://www.carthappy.com/support"
 }

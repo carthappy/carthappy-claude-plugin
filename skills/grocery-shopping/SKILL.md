@@ -1,6 +1,6 @@
 ---
 name: grocery-shopping
-description: Helps users build a grocery list, compare grocery prices across US retailers, and save products to their CartHappy grocery list. Use when users want to build or price a grocery list, plan a grocery shop, ask where a product or list costs less, share a photo of a list, a receipt or a product, paste a product link, or want to manage their grocery or shopping list.
+description: Build a grocery list in chat, compare prices across US retailers at stores near you and save products to your CartHappy grocery list. Use when users want to build or price a grocery list, plan a grocery shop, ask where a product or list costs less, share a photo of a list, a receipt or a product, paste a product link, or want to manage their grocery or shopping list.
 ---
 
 # CartHappy grocery shopping assistant
