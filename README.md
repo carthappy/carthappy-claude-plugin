@@ -1,14 +1,15 @@
 # CartHappy for Claude
 
-Build your grocery list in chat. CartHappy automatically compares prices at the stores near you and saves your list.
+Tell Claude what groceries you need. CartHappy compares prices across US retailers near you and shows you where your list costs less.
 
-Type your list, take a photo of a receipt or a product, or paste a product link. Claude finds each product, compares prices across US retailers at stores near you, and keeps your list so you only add new items next time.
+Type your list, take a photo of a receipt or a product, or paste a product link. Claude finds each product, compares prices at the stores near you and shows where each item costs less.
 
 ## What you can do
 
-- Price a whole grocery list and see where to shop
-- Check one product at the stores around you
-- Save products to your CartHappy grocery list, sorted under the store where each one costs least
+- Price your whole grocery list and see where to shop for less
+- Start from a typed list, a photo of a receipt or a product, or a product link
+- See prices with store discounts and coupons included
+- Keep a grocery list that sorts each product under the store where it costs least
 
 ## What's included
 
