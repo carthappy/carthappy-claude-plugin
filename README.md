@@ -19,10 +19,7 @@ MCP documentation: https://www.carthappy.com/mcp/claude/docs
 
 ## Install
 
-```bash
-claude plugin marketplace add carthappy/carthappy-claude-plugin
-claude plugin install carthappy@carthappy
-```
+In Claude, open the plugin directory and add CartHappy.
 
 ## Structure
 
