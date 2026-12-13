@@ -1,6 +1,6 @@
 {
   "name": "carthappy",
-  "displayName": "CartHappy Grocery Assistant",
+  "displayName": "CartHappy",
   "version": "0.1.1",
   "license": "Apache-2.0",
   "description": "Tell Claude what groceries you need. CartHappy compares prices across US retailers near you and shows you where your list costs less.",
