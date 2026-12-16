@@ -2,7 +2,7 @@
   "mcpServers": {
     "carthappy": {
       "type": "streamable-http",
-      "url": "https://www.carthappy.com/mcp/v2/claude"
+      "url": "https://www.carthappy.com/mcp/claude"
     }
   }
 }
