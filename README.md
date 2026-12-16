@@ -13,7 +13,7 @@ Type your list, take a photo of a receipt or a product, or paste a product link.
 
 ## What's included
 
-- **CartHappy MCP server** (`https://www.carthappy.com/mcp/v2/claude`): tools to find stores near a zip, compare product prices, and manage the user's grocery list. Tools that use the user's stores or grocery list ask them to sign in with their CartHappy account.
+- **CartHappy MCP server** (`https://www.carthappy.com/mcp/claude`): public tools to find stores near a zip, compare product prices, and manage grocery lists.
 - **`grocery-shopping` skill**: takes the user from a rough list (typed, a photo, a receipt or a product link) to where to buy it for less, and saves it to their grocery list.
 
 MCP documentation: https://www.carthappy.com/mcp/claude/docs
